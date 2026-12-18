@@ -1,0 +1,8 @@
+PASS renderer scripts, exact HTTP bytes, CSP, isolated feed, synthetic frame
+PASS Windows SDK MakeAppx pack and unpack, 26 payload files and all SHA-256 blocks
+PASS unpacked WebView2 sample, five presented frame signals and in-memory color check
+PASS portable Windows ZIP matches verified package staging
+Source entries: 59
+display.html SHA-256: 094409d1bd2f0f0f22bd3cd83752bf6c477e4ada0f2639002c67949878030653
+Package identity: local staging only
+Unsigned. No installation, certification or Store submission performed.
