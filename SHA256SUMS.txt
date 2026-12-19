@@ -1,3 +1,2 @@
-f27fa34348340d638cdd6230d7ef4284a3054f4429f2c6c3c2ae4982c79fb79b  Hatchguard-Companion-source.zip
-1a6a2c95a8fc493f513ceb9e33527a3489044a1006245f2422acf2100912728d  Hatchguard-Companion-1.0.0.0-Windows-x64.zip
-f2236310fbec667a7b7df505ea38d5c9fea2d314869c9af617b9f71fb285a3b8  Offline-Sample.png
+38adc6c66564d7c74e75b7d210a4e71498d056e78ae869d50dd3654eb00d7c12  Hatchguard-Companion-source.zip
+8d61ef79cd92cf662f668018d2a6469655ad751e46d4657c9100a248138ac2c9  Hatchguard-Companion-1.0.3.0-Windows-x64.zip
