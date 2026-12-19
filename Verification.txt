@@ -3,6 +3,6 @@ PASS Windows SDK MakeAppx pack and unpack, 26 payload files and all SHA-256 bloc
 PASS unpacked WebView2 sample, five presented frame signals and in-memory color check
 PASS portable Windows ZIP matches verified package staging
 Source entries: 59
-display.html SHA-256: 4d800fe6f930281d7039f81a70ada7369200b077783cbb87387888bd9ae8e88b
+display.html SHA-256: 267af5c17a83684cf8ab1c2d98b2a9ac1f9589d2b6343524f9b3e339800589c7
 Package identity: local staging only
 Unsigned. No installation, certification or Store submission performed.
