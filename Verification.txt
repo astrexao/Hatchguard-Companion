@@ -1,8 +1,8 @@
 PASS renderer scripts, exact HTTP bytes, CSP, isolated feed, synthetic frame
 PASS Windows SDK MakeAppx pack and unpack, 26 payload files and all SHA-256 blocks
-PASS unpacked WebView2 sample, five presented frame signals and in-memory color check
+SKIPPED WebView2 sample. Use --test-renderer on a desktop with WebGL 2.
 PASS portable Windows ZIP matches verified package staging
 Source entries: 59
-display.html SHA-256: 267af5c17a83684cf8ab1c2d98b2a9ac1f9589d2b6343524f9b3e339800589c7
+display.html SHA-256: ae5d2ce39a38251ee106df5c827066248c2dba59b1e20a20bdde375957eb0b48
 Package identity: local staging only
 Unsigned. No installation, certification or Store submission performed.
