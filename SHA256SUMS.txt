@@ -1,3 +1,3 @@
-2f9b4796895f6f5a3df9fac036bdebcedb8b45eef9f138580bf1fbab996a38c2  Hatchguard-Companion-1.0.57.0-x64-unsigned.msix
+57396b70ae12962421d1774dd304bd6a86c903a4fc43657257fe8dc5ff68c2b6  Hatchguard-Companion-1.0.58.0-x64-unsigned.msix
 77680b0db353a3c0598e1655e1cf552c16af7a9efa498a818c8b4fdae109e716  Hatchguard-Companion-source.zip
-1d26210880d4f7414d2aa673fa21bbf1073afb0e15f641b428eb1b8494e69db8  Hatchguard-Companion-1.0.57.0-Windows-x64.zip
+77dd4d96a4f8c486ab3bb441421d2c35a93bd46d7e87cedcf84f523fa3309623  Hatchguard-Companion-1.0.58.0-Windows-x64.zip

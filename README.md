@@ -2,7 +2,7 @@
 
 An optional graphics viewer for **Hatchguard – The Hollow Sun** on Windows. You can play the full game in Roblox with Standard graphics. Enhanced changes how it looks. It gives no extra rewards or combat bonuses.
 
-[**Download for Windows x64**](https://github.com/astrexao/Hatchguard-Companion/releases/download/v1.0.57-alpha.1/Hatchguard-Companion-1.0.57.0-Windows-x64.zip) · [Release notes](https://github.com/astrexao/Hatchguard-Companion/releases/tag/v1.0.57-alpha.1) · [Viewer source ZIP](https://github.com/astrexao/Hatchguard-Companion/releases/download/v1.0.57-alpha.1/Hatchguard-Companion-source.zip) · [Checksums](SHA256SUMS.txt)
+[**Download for Windows x64**](https://github.com/astrexao/Hatchguard-Companion/releases/download/v1.0.58-alpha.1/Hatchguard-Companion-1.0.58.0-Windows-x64.zip) · [Release notes](https://github.com/astrexao/Hatchguard-Companion/releases/tag/v1.0.58-alpha.1) · [Viewer source ZIP](https://github.com/astrexao/Hatchguard-Companion/releases/download/v1.0.58-alpha.1/Hatchguard-Companion-source.zip) · [Checksums](SHA256SUMS.txt)
 
 ![Sun Crown and Pip by the stone path in the offline sample](Offline-Sample.png)
 
@@ -23,7 +23,7 @@ Live display is experimental. Logs can grow during long sessions. The viewer nev
 
 ## Inspect the release
 
-The viewer source is attached as [Hatchguard-Companion-source.zip](https://github.com/astrexao/Hatchguard-Companion/releases/download/v1.0.57-alpha.1/Hatchguard-Companion-source.zip). Extract it and follow the included README for build instructions. GitHub’s automatic source archives contain this distribution page and its supporting files. See the [verification record](Verification.txt) and [rights and dependencies](NOTICE.md).
+The viewer source is attached as [Hatchguard-Companion-source.zip](https://github.com/astrexao/Hatchguard-Companion/releases/download/v1.0.58-alpha.1/Hatchguard-Companion-source.zip). Extract it and follow the included README for build instructions. GitHub’s automatic source archives contain this distribution page and its supporting files. See the [verification record](Verification.txt) and [rights and dependencies](NOTICE.md).
 
 For help, [open an issue](https://github.com/astrexao/Hatchguard-Companion/issues). Include the app version and what happened. Keep personal details and raw log files out of public reports.
 
