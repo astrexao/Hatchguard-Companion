@@ -3,6 +3,6 @@ PASS Windows SDK MakeAppx pack and unpack, 26 payload files and all SHA-256 bloc
 SKIPPED WebView2 sample. Use --test-renderer on a desktop with WebGL 2.
 PASS portable Windows ZIP matches verified package staging
 Source entries: 59
-display.html SHA-256: ae5d2ce39a38251ee106df5c827066248c2dba59b1e20a20bdde375957eb0b48
+display.html SHA-256: d6d17703079fd18fb02360b0593c110ea70afdf4de20d0fb4d5ac8ebd3a6380b
 Package identity: local staging only
 Unsigned. No installation, certification or Store submission performed.
