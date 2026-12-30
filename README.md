@@ -2,14 +2,14 @@
 
 An optional graphics viewer for **Hatchguard – The Hollow Sun** on Windows. You can play the full game in Roblox with Standard graphics. Enhanced changes how it looks. It gives no extra rewards or combat bonuses.
 
-[**Download for Windows x64**](https://github.com/astrexao/Hatchguard-Companion/releases/download/v1.0.63-alpha.1/Hatchguard-Companion-1.0.63.0-Windows-x64.zip) · [Release notes](https://github.com/astrexao/Hatchguard-Companion/releases/tag/v1.0.63-alpha.1) · [Viewer source ZIP](https://github.com/astrexao/Hatchguard-Companion/releases/download/v1.0.63-alpha.1/Hatchguard-Companion-source.zip) · [Checksums](SHA256SUMS.txt)
+[**Download for Windows x64**](https://github.com/astrexao/Hatchguard-Companion/releases/download/v1.0.137-alpha.1/Hatchguard-Companion-1.0.137.0-Windows-x64.zip) · [Release notes](https://github.com/astrexao/Hatchguard-Companion/releases/tag/v1.0.137-alpha.1) · [Viewer source ZIP](https://github.com/astrexao/Hatchguard-Companion/releases/download/v1.0.137-alpha.1/Hatchguard-Companion-source.zip) · [Checksums](https://github.com/astrexao/Hatchguard-Companion/releases/download/v1.0.137-alpha.1/SHA256SUMS.txt)
 
 ![Sun Crown and Pip by the stone path in the offline sample](Offline-Sample.png)
 
 ## Try it offline
 
 1. Use Windows 10 build 19041 or later on x64 with Microsoft Edge WebView2 Evergreen and a WebGL 2 graphics driver.
-2. Compare the downloaded ZIP with [SHA256SUMS.txt](SHA256SUMS.txt). This alpha is unsigned. If Windows blocks it, keep your protections enabled and play in Standard.
+2. Compare the downloaded ZIP with [SHA256SUMS.txt](https://github.com/astrexao/Hatchguard-Companion/releases/download/v1.0.137-alpha.1/SHA256SUMS.txt). This alpha is unsigned. If Windows blocks it, keep your protections enabled and play in Standard.
 3. Extract the entire ZIP, open `Hatchguard.exe` and choose **View sample**. You can see Sun Crown without opening Roblox, signing in or granting log access.
 
 ## Connect to a hunt
@@ -23,7 +23,7 @@ Live display is experimental. Logs can grow during long sessions. The viewer nev
 
 ## Inspect the release
 
-The viewer source is attached as [Hatchguard-Companion-source.zip](https://github.com/astrexao/Hatchguard-Companion/releases/download/v1.0.63-alpha.1/Hatchguard-Companion-source.zip). Extract it and follow the included README for build instructions. GitHub’s automatic source archives contain this distribution page and its supporting files. See the [verification record](Verification.txt) and [rights and dependencies](NOTICE.md).
+The viewer source is attached as [Hatchguard-Companion-source.zip](https://github.com/astrexao/Hatchguard-Companion/releases/download/v1.0.137-alpha.1/Hatchguard-Companion-source.zip). Extract it and follow the included README for build instructions. GitHub’s automatic source archives contain this distribution page and its supporting files. See the [verification record](https://github.com/astrexao/Hatchguard-Companion/releases/download/v1.0.137-alpha.1/Verification.txt) and [rights and dependencies](NOTICE.md).
 
 For help, [open an issue](https://github.com/astrexao/Hatchguard-Companion/issues). Include the app version and what happened. Keep personal details and raw log files out of public reports.
 
